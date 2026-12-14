@@ -1,0 +1,217 @@
+
+/* ==========================================
+   SPRINGTIME IN MICHIGAN - HOMEWORK 2
+   Shared CSS stylesheet
+   ========================================== */
+
+/* BODY */
+body {
+    background-color: #F1F5F2;
+    color: #26352D;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+/* SKIP TO MAIN CONTENT */
+.skip-link {
+    position: absolute;
+    top: -50px;
+    left: 10px;
+    background-color: #FFFFFF;
+    color: #163D2B;
+    padding: 10px 15px;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+/* HEADER */
+header {
+    background-color: #234B3B;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAVIGATION */
+nav {
+    display: inline-block;
+    width: 80%;
+    background-color: #386B50;
+    padding: 10px;
+    box-sizing: border-box;
+    vertical-align: middle;
+}
+
+/* Descendant selector: only images inside nav */
+nav img {
+    width: 10%;
+    height: auto;
+    vertical-align: middle;
+}
+
+/* Navigation list */
+nav ul {
+    display: inline-block;
+    width: 85%;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    vertical-align: middle;
+}
+
+/*
+li {
+    display: inline-block;
+    width: 150px;
+    padding: 10px;
+}
+*/
+
+/* Navigation links */
+nav a {
+    color: #FFFFFF;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+nav a:hover {
+    color: #FDE68A;
+}
+
+nav a:focus {
+    outline: 3px solid #FFFFFF;
+    outline-offset: 4px;
+}
+
+/* MAIN HEADING */
+h1 {
+    color: #FFFFFF;
+    font-family: Georgia, "Times New Roman", serif;
+    text-align: center;
+}
+
+/* MAIN CONTENT */
+main {
+    background-color: #FFFFFF;
+    font-size: 18px;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 1100px;
+    min-height: 300px;
+    box-sizing: border-box;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* CONTENT LINKS */
+main a {
+    color: #155B38;
+    font-weight: bold;
+}
+
+main a:hover {
+    color: #8A341C;
+}
+
+main a:focus {
+    outline: 3px solid #D97706;
+    outline-offset: 3px;
+}
+
+/* GRID LAYOUT */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: space-evenly;
+    align-items: center;
+    row-gap: 20px;
+}
+
+/* Only images inside the grid */
+.grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* FLEX LAYOUT */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+/* Only images inside the flex container */
+.flex img {
+    width: 250px;
+    height: 190px;
+    object-fit: cover;
+    margin: 10px;
+}
+
+/* GALLERY IMAGE APPEARANCE */
+.grid img,
+.flex img {
+    border: 3px solid #DCE9DF;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #234B3B;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #FDE68A;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 600px) {
+
+    nav {
+        width: 100%;
+    }
+
+    nav ul {
+        width: 85%;
+    }
+
+    .grid {
+        grid-template-columns: 90%;
+        justify-content: center;
+    }
+
+    .grid img {
+        height: auto;
+    }
+
+    .flex {
+        justify-content: center;
+    }
+
+    .flex img {
+        width: 90%;
+        height: auto;
+    }
+
+    main {
+        padding: 15px;
+        margin: 10px;
+    }
+}
