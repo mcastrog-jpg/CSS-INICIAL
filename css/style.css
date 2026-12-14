@@ -1,98 +1,184 @@
 
 /* =========================================
-   PROYECTO INTRODUCCIÓN A CSS3
-   Hoja de estilos compartida para las 3 páginas
+   SPRINGTIME IN MICHIGAN
+   Hoja de estilos compartida - CSS3
    ========================================= */
 
-/* 1. Estilos generales del documento */
+/* 1. BODY */
 body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
+    line-height: 1.6;
+    background-color: #F1F5F2;
+    color: #26352D;
     margin: 0;
     padding: 0;
-    background-color: #F1F5F9;
-    color: #1E293B;
 }
 
-/* 2. Encabezado */
+/* 2. HEADER */
 header {
-    background-color: #16324F;
+    background-color: #234B3B;
     color: #FFFFFF;
-    padding: 25px;
+    text-align: center;
+    padding: 25px 20px;
 }
 
-/* 3. Barra de navegación */
+header img {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin: 20px auto 5px;
+    display: block;
+}
+
+/* 3. NAVIGATION */
 nav {
-    background-color: #245B78;
-    padding: 15px;
+    background-color: #386B50;
+    padding: 12px;
+    border-radius: 8px;
 }
 
-/* 4. Contenido principal */
-main {
-    background-color: #FFFFFF;
-    font-size: 18px;
-    padding: 25px;
-    min-height: 300px;
-}
-
-/* 5. Pie de página */
-footer {
-    background-color: #16324F;
-    color: #FFFFFF;
-    padding: 20px;
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
     text-align: center;
 }
 
-/* 6. Elementos de lista */
-li {
+nav li {
     display: inline-block;
     width: 150px;
-    padding: 8px;
+    padding: 10px;
+    margin: 4px;
+    background-color: #E8F2E9;
+    border-radius: 6px;
 }
 
-/* 7. Títulos principales */
-h1 {
-    text-align: center;
-    font-family: Georgia, "Times New Roman", serif;
-    color: #16324F;
-}
-
-/* 8. Párrafos */
-p {
-    line-height: 1.6;
-}
-
-/* Estilos adicionales para navegación */
 nav a {
-    color: #FFFFFF;
+    color: #234B3B;
     text-decoration: none;
     font-weight: bold;
 }
 
 nav a:hover {
+    color: #A34220;
     text-decoration: underline;
 }
 
-/* Accesibilidad: indicador visible al navegar con teclado */
+nav a:focus-visible {
+    outline: 3px solid #FFFFFF;
+    outline-offset: 4px;
+}
+
+/* 4. HEADINGS */
+h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.2em;
+    text-align: center;
+    color: #FFFFFF;
+    margin: 20px 0 5px;
+}
+
+/* 5. MAIN CONTENT */
+main {
+    background-color: #FFFFFF;
+    font-size: 18px;
+    padding: 30px;
+    margin: 25px auto;
+    max-width: 1100px;
+    min-height: 300px;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+main p {
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* 6. LINKS */
+main a {
+    color: #17613F;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+main a:hover {
+    color: #A34220;
+}
+
 a:focus-visible {
-    outline: 3px solid #F59E0B;
+    outline: 3px solid #D97706;
     outline-offset: 3px;
 }
 
-/* Imágenes adaptables */
-img {
-    max-width: 100%;
-    height: auto;
+/* 7. IMAGE GALLERY */
+main div {
+    text-align: center;
 }
 
-/* Ajustes para pantallas pequeñas */
+main div img {
+    width: 220px;
+    height: 170px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 10px;
+    border: 3px solid #DCE9DF;
+    transition: transform 0.3s ease;
+}
+
+main div img:hover {
+    transform: scale(1.04);
+}
+
+/* 8. FOOTER */
+footer {
+    background-color: #234B3B;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    max-width: 900px;
+    margin: auto;
+}
+
+footer a {
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #FDE68A;
+}
+
+/* 9. RESPONSIVE DESIGN */
 @media screen and (max-width: 600px) {
-    li {
+
+    nav li {
         display: block;
         width: auto;
+        margin: 8px auto;
     }
 
     main {
-        padding: 15px;
+        padding: 18px;
+        margin: 15px;
+    }
+
+    h1 {
+        font-size: 1.7em;
+    }
+
+    main div img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
     }
 }
