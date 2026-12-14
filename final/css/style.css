@@ -1,0 +1,365 @@
+/* SABORES DEL MUNDO — hoja de estilos compartida */
+
+:root {
+    --ink: #29231f;
+    --muted: #66584f;
+    --cream: #fffaf3;
+    --paper: #ffffff;
+    --terracotta: #a84425;
+    --terracotta-dark: #783018;
+    --gold: #e6ad45;
+    --olive: #405b42;
+    --line: #eadfd2;
+    --shadow: 0 12px 30px rgba(41, 35, 31, 0.10);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 1rem;
+    z-index: 1000;
+    padding: 0.8rem 1.1rem;
+    border-radius: 0 0 10px 10px;
+    background: #ffffff;
+    color: #29231f;
+    font-weight: 700;
+    box-shadow: var(--shadow);
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+.site-header {
+    color: #ffffff;
+    background:
+        linear-gradient(120deg, rgba(41, 35, 31, 0.96), rgba(120, 48, 24, 0.92));
+    padding: 1.2rem 5vw 3.2rem;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.brand {
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.55rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+}
+
+.brand span {
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.55rem;
+}
+
+nav a {
+    display: inline-block;
+    padding: 0.55rem 0.9rem;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #29231f;
+    transform: translateY(-2px);
+}
+
+a:focus-visible {
+    outline: 3px solid #f3c766;
+    outline-offset: 4px;
+}
+
+.hero {
+    max-width: 1180px;
+    margin: 3.2rem auto 0;
+}
+
+.eyebrow {
+    margin: 0 0 0.5rem;
+    color: #f3c766;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    max-width: 780px;
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    line-height: 1.04;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 1.2rem 0 0;
+    color: #f8e9dc;
+    font-size: 1.1rem;
+}
+
+main {
+    width: min(1180px, 90%);
+    margin: 0 auto;
+    padding: 3.5rem 0 4.5rem;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.4rem;
+}
+
+.section-heading h2 {
+    margin: 0;
+    color: var(--terracotta-dark);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.8rem, 4vw, 2.7rem);
+    line-height: 1.15;
+}
+
+.section-heading p {
+    max-width: 470px;
+    margin: 0;
+    color: var(--muted);
+}
+
+.intro-card {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3.5rem;
+    padding: 1.5rem;
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    background: var(--paper);
+    box-shadow: var(--shadow);
+}
+
+.intro-card h2 {
+    margin: 0 0 0.7rem;
+    color: var(--terracotta-dark);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2rem;
+}
+
+.intro-card p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.intro-card img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.food-card {
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: var(--paper);
+    box-shadow: 0 7px 20px rgba(41, 35, 31, 0.07);
+    transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+}
+
+.food-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.food-card-content {
+    padding: 1.1rem 1.2rem 1.3rem;
+}
+
+.food-card h3 {
+    margin: 0 0 0.35rem;
+    color: var(--terracotta-dark);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.35rem;
+}
+
+.food-card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.food-card:nth-child(2) img {
+    border-radius: 0 0 42px 0;
+}
+
+.food-card:nth-child(3) img {
+    border-radius: 0 0 0 42px;
+}
+
+.food-card:nth-child(4) img {
+    filter: saturate(1.12);
+}
+
+.food-card:nth-child(5) img {
+    object-position: center 60%;
+}
+
+.food-card:nth-child(6) img {
+    filter: contrast(1.04);
+}
+
+.photo-strip {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.2rem;
+    margin-top: 3rem;
+}
+
+.photo-strip img {
+    width: min(30%, 330px);
+    height: 190px;
+    object-fit: cover;
+}
+
+img {
+    max-width: 100%;
+    padding: 6px;
+    border: 1px solid #d8c8b7;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 5px 14px rgba(41, 35, 31, 0.12);
+}
+
+.note {
+    margin-top: 2.5rem;
+    padding: 1.2rem 1.4rem;
+    border-left: 5px solid var(--gold);
+    border-radius: 0 12px 12px 0;
+    background: #fff1d5;
+    color: #49351b;
+}
+
+.site-footer {
+    padding: 2rem 5%;
+    background: #29231f;
+    color: #f8e9dc;
+    text-align: center;
+}
+
+.site-footer p {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.site-footer a {
+    color: #f3c766;
+}
+
+@media (max-width: 800px) {
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: flex-start;
+    }
+
+    .food-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .intro-card {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-strip img {
+        width: 45%;
+    }
+}
+
+@media (max-width: 540px) {
+    .site-header {
+        padding-inline: 5%;
+    }
+
+    nav {
+        gap: 0.4rem;
+    }
+
+    nav a {
+        padding: 0.5rem 0.7rem;
+        font-size: 0.85rem;
+    }
+
+    main {
+        width: 92%;
+        padding-top: 2.3rem;
+    }
+
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .photo-strip img {
+        width: 100%;
+    }
+}
